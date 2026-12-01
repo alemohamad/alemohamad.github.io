@@ -1513,6 +1513,7 @@ textarea.w-select {
 .w-lightbox-inactive,
 .w-lightbox-inactive:hover {
   opacity: 0;
+  pointer-events: none;
 }
 .w-richtext:before,
 .w-richtext:after {
